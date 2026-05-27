@@ -1,5 +1,5 @@
 {
-    "name":"Messenger",
+    "name":"aseqbase/messenger",
     "description":"To add Messenger modules",
     "type": "package",
     "license": "GPL-3.0-only",
